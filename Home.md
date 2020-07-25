@@ -7,3 +7,8 @@ This side-project is one such instance where I am learning argparse, PyPI, creat
 I made use of free-version of WeatherBIT API which serves one port at time, but gives lots of feature-studded responses, actually more than I needed. 
 
 This project is still in early phases, as I have just decided its architecture using subparsers. Will add more features in coming days.
+
+### 26/07/2020  
+Introduced subparsers and main, feature-based separate scripts just to make sure it becomes easier to scale-up later on.  
+Added -u,--units option to get results on various different unit styles.  
+Also added -d,--detailed option to get detailed (almost everything required) for daily weather precautions and informations. From solar-radiation to UV exposure.
