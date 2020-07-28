@@ -12,3 +12,7 @@ This project is still in early phases, as I have just decided its architecture u
 Introduced subparsers and main, feature-based separate scripts just to make sure it becomes easier to scale-up later on.  
 Added -u,--units option to get results on various different unit styles.  
 Also added -d,--detailed option to get detailed (almost everything required) for daily weather precautions and informations. From solar-radiation to UV exposure.
+
+### 27/08/20
+- Added 'snowfall' data under --detailed optional argument section.
+- Introduced RawTextHelpFormatter in help sectionn for better alignment of help message.
