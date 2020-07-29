@@ -17,3 +17,12 @@ This project is still in early phases, as I have just decided its architecture u
 - Introduced new sub-command named postalcode, which helps to get weather data similar to that of city subparser but based on given postalcode.
 - Added 'snowfall' data under --detailed optional argument section.
 - Introduced RawTextHelpFormatter in help section for better alignment of help message.
+
+### 28/08/20
+- Rigorous local testing with testpypi.org. All builds failed. Had issues with long_description tag in PyPI setup.py file.
+- 2 build failed versions in pypi.org namely v0.1.0 and v0.1.1 under 3 alpha test release.
+
+### 29/08/20
+- Working v0.1.2 3 alpha test release in pypi.org
+- Finally compatible with py2 and py3. Had issues in modular imports earlier when tested with py3 installed docker container.
+- Updated readme.md both in pypi.org and github.com
