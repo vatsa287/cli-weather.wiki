@@ -26,3 +26,9 @@ This project is still in early phases, as I have just decided its architecture u
 - Working v0.1.2 3 alpha test release in pypi.org
 - Finally compatible with py2 and py3. Had issues in modular imports earlier when tested with py3 installed docker container.
 - Updated readme.md both in pypi.org and github.com
+
+### 30/08/20
+- Completed working and publishing new v0.1.3 release with new features.
+- Introduced new -a or --airquality subcommand to give air quality data on anywhere on planet.
+- With combination of -a and -d gives complete data on so2,no2,co and many more pollutant concentration information along with the risk status based on the aqi since the WeatheBIT API does not have category for aqi since its country or region specific, leveraged one from cental pollution control board.
+- Introduced choices for units, and also alerting info when none of positional args are specified.
