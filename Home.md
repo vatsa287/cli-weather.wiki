@@ -32,3 +32,8 @@ This project is still in early phases, as I have just decided its architecture u
 - Introduced new -a or --airquality subcommand to give air quality data on anywhere on planet.
 - With combination of -a and -d gives complete data on so2,no2,co and many more pollutant concentration information along with the risk status based on the aqi since the WeatheBIT API does not have category for aqi since its country or region specific, leveraged one from cental pollution control board.
 - Introduced choices for units, and also alerting info when none of positional args are specified.
+
+### 31/07/20
+- Introduced new optional argument -f, --forecast which gives 7 day weather forecast [for now will extend to airquality forecast by next release] with daily intervals from any point on the planet. The result can be fetched by either the city name or postalcode.
+- Forecast data from the world's most accurate weather models including the GFS 13km, ECMWF, DWD 6.5km ICON-Europe, and NOAA 3km HRRR.
+- Code reuse made for both city and postalcode by dividing functions in each class to new modules altogether.
