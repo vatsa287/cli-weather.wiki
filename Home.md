@@ -13,21 +13,21 @@ This project is still in early phases, as I have just decided its architecture u
 - Added -u,--units option to get results on various different unit styles.  
 - Also added -d,--detailed option to get detailed (almost everything required) for daily weather precautions and informations. From solar-  radiation to UV exposure.
 
-### 27/08/20
+### 27/07/20
 - Introduced new sub-command named postalcode, which helps to get weather data similar to that of city subparser but based on given postalcode.
 - Added 'snowfall' data under --detailed optional argument section.
 - Introduced RawTextHelpFormatter in help section for better alignment of help message.
 
-### 28/08/20
+### 28/07/20
 - Rigorous local testing with testpypi.org. All builds failed. Had issues with long_description tag in PyPI setup.py file.
 - 2 build failed versions in pypi.org namely v0.1.0 and v0.1.1 under 3 alpha test release.
 
-### 29/08/20
+### 29/07/20
 - Working v0.1.2 3 alpha test release in pypi.org
 - Finally compatible with py2 and py3. Had issues in modular imports earlier when tested with py3 installed docker container.
 - Updated readme.md both in pypi.org and github.com
 
-### 30/08/20
+### 30/07/20
 - Completed working and publishing new v0.1.3 release with new features.
 - Introduced new -a or --airquality subcommand to give air quality data on anywhere on planet.
 - With combination of -a and -d gives complete data on so2,no2,co and many more pollutant concentration information along with the risk status based on the aqi since the WeatheBIT API does not have category for aqi since its country or region specific, leveraged one from cental pollution control board.
