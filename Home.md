@@ -30,10 +30,15 @@ This project is still in early phases, as I have just decided its architecture u
 ### 30/07/20
 - Completed working and publishing new v0.1.3 release with new features.
 - Introduced new -a or --airquality subcommand to give air quality data on anywhere on planet.
-- With combination of -a and -d gives complete data on so2,no2,co and many more pollutant concentration information along with the risk status based on the aqi since the WeatheBIT API does not have category for aqi since its country or region specific, leveraged one from cental pollution control board.
+- With combination of -a and -d gives complete data on so2,no2,co and many more pollutant concentration information along with the risk status based on the aqi since the WeatherBIT API does not have category for aqi since its country or region specific, leveraged one from central pollution control board,India.
 - Introduced choices for units, and also alerting info when none of positional args are specified.
 
 ### 31/07/20
 - Introduced new optional argument -f, --forecast which gives 7 day weather forecast [for now will extend to airquality forecast by next release] with daily intervals from any point on the planet. The result can be fetched by either the city name or postalcode.
 - Forecast data from the world's most accurate weather models including the GFS 13km, ECMWF, DWD 6.5km ICON-Europe, and NOAA 3km HRRR.
 - Code reuse made for both city and postalcode by dividing functions in each class to new modules altogether.
+
+### 2/09/20
+- PyPI v0.1.5 Beta is out. Is serving fast and fine.
+- New README.md is to be drafted.
+- Social media template is done and uploaded.
